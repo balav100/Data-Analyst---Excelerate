@@ -8,7 +8,7 @@
 **Duration:** 9 February 2026 – 9 March 2026  
 **Completion Date:** 9 March 2026
 
-![Internship completion badge](assets/Badge.webp)
+
 
 ---
 
