@@ -158,7 +158,6 @@ The comparison highlighted a meaningful difference between these two outcome gro
 
 I successfully completed the AI Powered Data Analysis Remote Internship. The completion certificate recognizes participation in the program supported by Rochester Institute of Technology's Tiger STRIPES Program and powered by Excelerate.
 
-![Internship completion certificate](assets/Internship_Completion.webp)
 
 ### 360-degree evaluation
 
