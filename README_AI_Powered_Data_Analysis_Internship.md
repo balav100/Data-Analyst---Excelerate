@@ -10,8 +10,6 @@
 
 
 
----
-
 ## Overview
 
 This repository documents my work and learning during the **AI Powered Data Analysis Remote Internship** conducted by Excelerate in partnership with the Rochester Institute of Technology (RIT), through RIT's Tiger STRIPES Program.
